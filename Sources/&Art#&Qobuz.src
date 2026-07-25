@@ -59,7 +59,7 @@ FindLine "data-live-props-value=\""
 Unspace
 RegExpReplace ".*data-live-props-value=\"(.*)\".*" "\1"
 Replace "&quot;" "\""
-RegExpReplace ".*\"albums\":\"({.*?})\".*" "\[\1\]"
+RegExpReplace ".*?\"albums\":\"(\{.*?\})\".*" "\[$1\]"
 Replace "{\\\"" "{\""
 Replace "\\\":" "\":"
 Replace ":\\\"" ":\""
